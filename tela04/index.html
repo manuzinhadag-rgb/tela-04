@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="topo">
+        <h1>Sistema Hospitalar</h1>
+        <p>Modulos: Atendimento Médico</p>
+    </header>
+    <div class="container mt-4">
+        <div class="card-box">
+            <h3>Protuário do paciente</h3>
+            <div class="row">
+                <div class="col-md-6">
+                    <p><strong>Nome:</strong> João da Silva</p>
+                    <p><strong>CPF:</strong>000.000.000-00</p>
+                    <p><strong>Data de nascimento:</strong>01/01/1990</p>
+                </div>
+            <div class="col-md-6">
+                <p><strong>Sexo:</strong> Masculino</p>
+                <p><strong>Telefone:</strong> (61) 99999-9999</p>
+                <p><strong>Convênio:</strong>Sus</p>
+            </div>
+        </div>
+    </div>
+    <div class="card-box">
+        <h3>Registro do Atendimento</h3>
+        <div>
+            <label >CRM do Médico</label>
+            <input type="text"placeholder="Digite o CRM">
+        </div>
+
+        <div class="campo">
+            <label>Anamnese</label>
+            <textarea placeholder="Descreva os sintomas do paciente"></textarea>
+        </div>
+
+        <div class="campo">
+            <label>Exame físico</label>
+            <textarea placeholder="Resultados do exame físico"></textarea>
+        </div>
+    
+        <div class="campo">
+            <label>Diagnóstico(CID-10)</label>
+            <input type="text" placeholder="Ex:A00">
+        </div>
+
+        <div class="campo">
+            <label>Solicitação de Exames</label>
+            <textarea placeholder="Solicitar exames ou procedimentos"></textarea>
+        </div>
+
+        <div class="botoes">
+            <button class="btn-salvar">Salvar Atendimento</button>
+            <button class="btn-secundario">Cancelar</button>
+        </div>
+
+     <div>
+    </div>
+
+        
+</body>
+</html>
